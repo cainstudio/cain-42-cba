@@ -4,7 +4,6 @@
  "files": {
   "CBA_VERIFICATION_RESULTS.json": "a42a9c197ba89818cf3f91de89ba6b2346e4db8779d9beaccd0c40a6f35c7ac1",
   "CBA_EXTERNAL_REVIEW_STATUS.json": "017df21c18ccd616867b00a0ea53678452b05a41b3d952d4aa4feae25c6326e6",
-  "verify_cba_offline.py": "0386f955307a35fd28a5d12b6b29cab87f974f8b887ecce936e9fb8004c8125d",
   "CBA_PILOT.json": "67f6304840ec499a4db1a72efa9d409eff0cd609249a4acd7b3f46a3690a39e3",
   "CBA_PUBLIC_CHECK.json": "f5fdfa99a7d5017861b051db2c782dae360fea1ad2b72162bcaef623b6518293",
   "CBA_FINAL_REPORT.md": "c328c24e0a32be33cf858855806958dbd6c828e850770c8cd18f4e4d5b7264b1",
@@ -46,5 +45,5 @@
   "pilot/SALTS.json": "954e6d945b1d6e6c8f46c2a722c30168ae96e24a9e393bc520baed53a7b1668e",
   "pilot/CBA_RUN_REPORT.json": "0fb6828df5b27b18288205dd128199e84d71e608eafe3dc64fc71041f1bcda90"
  },
- "count": 43
+ "count": 42
 }
